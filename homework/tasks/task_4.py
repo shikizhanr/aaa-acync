@@ -30,3 +30,4 @@ async def coroutines_execution_order(i: int = 42) -> int:
     await task_1(i)
 
     # YOUR CODE GOES HERE
+    return 122122122
